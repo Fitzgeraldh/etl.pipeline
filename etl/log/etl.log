@@ -1,0 +1,32 @@
+[2026-12-11 09:55:09] [INFO] Début de l'ETL pour 2026-01-03 (exécution 2026-12-11 09:55:09.439)
+[2026-12-11 09:55:09] [INFO] Fin de l'ETL pour 2026-01-03 : 188 nouvelles lignes chargées
+[2026-12-11 09:55:09] [INFO] Début de l'ETL pour 2026-01-04 (exécution 2026-12-11 09:55:09.443)
+[2026-12-11 09:55:09] [WARN] Aucune nouvelle ligne pour le forum weedDetox (2026-01-04)
+[2026-12-11 09:55:09] [INFO] Fin de l'ETL pour 2026-01-04 : 0 nouvelles lignes chargées
+[2026-12-11 09:55:09] [INFO] Début de l'ETL pour 2026-01-05 (exécution 2026-12-11 09:55:09.449)
+[2026-12-11 09:55:09] [INFO] Fin de l'ETL pour 2026-01-05 : 3073 nouvelles lignes chargées
+[2026-12-11 09:55:09] [INFO] Début de l'ETL pour 2026-01-06 (exécution 2026-12-11 09:55:09.498)
+[2026-12-11 09:55:09] [WARN] Aucune nouvelle ligne pour le forum stopbullying (2026-01-06)
+[2026-12-11 09:55:09] [WARN] Aucune nouvelle ligne pour le forum weedDetox (2026-01-06)
+[2026-12-11 09:55:09] [INFO] Fin de l'ETL pour 2026-01-06 : 2274 nouvelles lignes chargées
+[2026-12-11 09:55:09] [INFO] Début de l'ETL pour 2026-01-07 (exécution 2026-12-11 09:55:09.589)
+[2026-12-11 09:55:09] [WARN] Aucune nouvelle ligne pour le forum stopbullying (2026-01-07)
+[2026-12-11 09:55:09] [INFO] Fin de l'ETL pour 2026-01-07 : 607 nouvelles lignes chargées
+[2026-12-11 09:55:09] [INFO] Début de l'ETL pour 2026-01-08 (exécution 2026-12-11 09:55:09.689)
+[2026-12-11 09:55:09] [WARN] Aucune nouvelle ligne pour le forum stopbullying (2026-01-08)
+[2026-12-11 09:55:09] [INFO] Fin de l'ETL pour 2026-01-08 : 539 nouvelles lignes chargées
+[2026-12-11 09:55:09] [INFO] Début de l'ETL pour 2026-01-09 (exécution 2026-12-11 09:55:09.799)
+[2026-12-11 09:55:09] [INFO] Fin de l'ETL pour 2026-01-09 : 568 nouvelles lignes chargées
+[2026-12-11 09:55:09] [INFO] Début de l'ETL pour 2026-01-10 (exécution 2026-12-11 09:55:09.917)
+[2026-12-11 09:55:10] [INFO] Fin de l'ETL pour 2026-01-10 : 33 nouvelles lignes chargées
+[2026-12-11 09:55:10] [INFO] Début de l'ETL pour 2026-01-06 (exécution 2026-12-11 09:55:10.027)
+[2026-12-11 09:55:10] [WARN] Aucune nouvelle ligne pour le forum ADHD (2026-01-06)
+[2026-12-11 09:55:10] [WARN] Aucune nouvelle ligne pour le forum BPD (2026-01-06)
+[2026-12-11 09:55:10] [WARN] Aucune nouvelle ligne pour le forum addiction (2026-01-06)
+[2026-12-11 09:55:10] [WARN] Aucune nouvelle ligne pour le forum mentalhealth (2026-01-06)
+[2026-12-11 09:55:10] [WARN] Aucune nouvelle ligne pour le forum stopbullying (2026-01-06)
+[2026-12-11 09:55:10] [WARN] Aucune nouvelle ligne pour le forum weedDetox (2026-01-06)
+[2026-12-11 09:55:10] [WARN] Aucune nouvelle ligne pour le forum zoloft (2026-01-06)
+[2026-12-11 09:55:10] [INFO] Fin de l'ETL pour 2026-01-06 : 0 nouvelles lignes chargées
+[2026-12-11 09:55:10] [INFO] Début de l'ETL pour 2026-01-11 (exécution 2026-12-11 09:55:10.125)
+[2026-12-11 09:55:10] [ERROR] Erreur lors de l'ETL pour 2026-01-11 : Dossier d'extraction introuvable : ../data/2026-01-11

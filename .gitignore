@@ -1,0 +1,22 @@
+# Environnement virtuel Python
+.venv/
+venv/
+
+# Cache et artefacts Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Fichiers système macOS / éditeurs
+.DS_Store
+.vscode/
+.idea/
+
+# Données brutes volumineuses à la racine (on conserve modeling/data/, etl/data_test/ et scd2/data_test/)
+/data/
+
+# Sorties volumineuses ou temporaires de test (on conserve les fichiers de suivi et d'exemple)
+etl/output/posts_reddit.csv
+etl/output_test/
+etl/log/etl_test.log

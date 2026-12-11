@@ -1,0 +1,5 @@
+id_post,titre,auteur,texte,categorie,nb_commentaires,nb_reactions,date_heure_post
+post_1,Post stable,auteur1,Texte stable,general,5,10,2020-01-01 10:00:00
+post_2,Post qui évolue,auteur2,Contenu initial,discussion,2,3,2020-01-01 11:00:00
+post_3,Post viral,auteur3,Contenu viral,aide,1,2,2020-01-01 12:00:00
+post_4,Post qui disparaît,auteur4,Contenu temporaire,question,3,5,2020-01-01 13:00:00

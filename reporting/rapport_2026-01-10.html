@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Rapport ETL – 2026-01-10</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; margin: 2rem auto; max-width: 900px; color: #222; }
+    h1, h2 { color: #1b365d; }
+    .badge { display: inline-block; padding: 0.25rem 0.65rem; border-radius: 4px; color: #fff; font-weight: bold; background: #1e7e34; }
+    .erreur { background: #fdecea; border-left: 4px solid #c82333; padding: 0.75rem 1rem; margin: 1rem 0; }
+    table { border-collapse: collapse; width: 100%; margin: 1rem 0 2rem; }
+    th, td { border: 1px solid #d0d7de; padding: 0.5rem 0.75rem; text-align: left; }
+    th { background: #f3f6fa; }
+  </style>
+</head>
+<body>
+  <h1>Rapport d'exécution ETL – 2026-01-10</h1>
+  <p><strong>Exécution :</strong> 2026-12-11 09:55:09.917 &nbsp;|&nbsp; <strong>Statut :</strong> <span class="badge">succès</span></p>
+  
+
+  <h2>Indicateurs clés</h2>
+  <table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Indicateur</th>
+      <th>Valeur</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Identifiant d'exécution</td>
+      <td>2026-12-11 09:55:09.917</td>
+    </tr>
+    <tr>
+      <td>Date d'extraction</td>
+      <td>2026-01-10</td>
+    </tr>
+    <tr>
+      <td>Statut</td>
+      <td>succès</td>
+    </tr>
+    <tr>
+      <td>Durée (secondes)</td>
+      <td>0.086</td>
+    </tr>
+    <tr>
+      <td>Fichiers CSV dans le dossier source</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>Forums traités</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>Lignes lues</td>
+      <td>2000</td>
+    </tr>
+    <tr>
+      <td>Lignes après transformation</td>
+      <td>2000</td>
+    </tr>
+    <tr>
+      <td>Lignes chargées (nouvelles)</td>
+      <td>33</td>
+    </tr>
+    <tr>
+      <td>Total cumulé de posts (posts_reddit.csv)</td>
+      <td>7282</td>
+    </tr>
+    <tr>
+      <td>Nombre de WARN</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>Nombre d'ERROR</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>Forums sans nouvelle ligne</td>
+      <td>Aucun</td>
+    </tr>
+  </tbody>
+</table>
+
+  <h2>Détail par forum</h2>
+  <table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>forum</th>
+      <th>nb_lignes_lues</th>
+      <th>nb_lignes_chargees</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>mentalhealth</td>
+      <td>1000</td>
+      <td>29</td>
+    </tr>
+    <tr>
+      <td>zoloft</td>
+      <td>1000</td>
+      <td>4</td>
+    </tr>
+  </tbody>
+</table>
+
+  <h2>Historique des exécutions pour le 2026-01-10</h2>
+  <table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>id_execution</th>
+      <th>date_debut</th>
+      <th>duree_secondes</th>
+      <th>statut</th>
+      <th>nb_lignes_lues</th>
+      <th>nb_lignes_chargees</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>2026-12-11 09:55:09.917</td>
+      <td>2026-12-11 09:55:09.917</td>
+      <td>0.086</td>
+      <td>succès</td>
+      <td>2000</td>
+      <td>33</td>
+    </tr>
+  </tbody>
+</table>
+</body>
+</html>
